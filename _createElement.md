@@ -1,5 +1,5 @@
-、、、
-export function createElement (
+<pre name="code" class="c++"> 
+　export function createElement (
   context: Component,/**/
   tag: any,
   data: any,
@@ -118,5 +118,5 @@ export function _createElement (
     return createEmptyVNode()
   }
 }
-、、、
+</pre>
 ![_createElement流程图](https://github.com/helo356/helo356.github.io/blob/master/createElement%E6%B5%81%E7%A8%8B.png)
