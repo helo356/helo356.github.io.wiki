@@ -1,20 +1,10 @@
 1.代码：
 <pre>
-<!DOCTYPE html>
-<html>
-
-<head>
-    <meta charset="utf-8">
-    <title>mounted</title>
-    <script src="../../dist/vue.js"></script>
-</head>
-
-<body>
     <div id="main">
         <h1>
             <ul>
                 <li v-for="(item,index) in items" :key="item.id" >
-                   
+                    {{item.id}}
                 </li>
             </ul>
         </h1>
@@ -40,9 +30,6 @@
             }
         });
     </script>
-</body>
-
-</html>
 </pre>
 
 (1)当key=index时，页面的渲染如下：
