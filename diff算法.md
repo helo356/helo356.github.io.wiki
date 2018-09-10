@@ -38,3 +38,7 @@ newStartIdx>newEndIdx:
 ![https://github.com/helo356/helo356.github.io/blob/master/diff5.png](https://github.com/helo356/helo356.github.io/blob/master/diff5.png)
 dom:
 ![https://github.com/helo356/helo356.github.io/blob/master/diff6.png](https://github.com/helo356/helo356.github.io/blob/master/diff6.png)
+
+针对v-for和map形成的子标签：
+设置key值时，再次渲染时只需要插入新的节点。
+不设置key值时，则认为它们是不同的节点，需要重新渲染。不建议使用index作为key值。
