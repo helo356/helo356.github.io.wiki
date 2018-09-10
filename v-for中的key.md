@@ -7,7 +7,20 @@
  </ul>
 </pre>
 <pre>
-
+data: function () {
+                return {
+                    h1: 1,
+                    items: [
+                        { id: 1 },
+                        { id: 2 },
+                        { id: 3 }]
+                };
+            },
+            methods: {
+                deleteLi() {
+                   temp=this.items.splice(1,0,{id:5});
+                }
+            }
 </pre>
 
 (1)当key=index时，页面的渲染如下：
