@@ -1,10 +1,10 @@
 1.代码：
 <pre>
- <ul>
-    <li v-for="(item,index) in items" :key="item.id" >
+ //<ul>
+    //<li v-for="(item,index) in items" :key="item.id" >
         {{item.id}}
-    </li>
-</ul>
+   // </li>
+//</ul>
 </pre>
 <pre>
 
