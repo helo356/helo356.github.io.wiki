@@ -14,7 +14,7 @@
         <h1>
             <ul>
                 <li v-for="(item,index) in items" :key="item.id" >
-                    {{item.id}}
+                   
                 </li>
             </ul>
         </h1>
@@ -45,4 +45,6 @@
 </html>
 </pre>
 
-(1)当key=index时，页面的渲染为
+(1)当key=index时，页面的渲染如下：
+![https://github.com/helo356/helo356.github.io/blob/master/key%E4%B8%BAindex.png](https://github.com/helo356/helo356.github.io/blob/master/key%E4%B8%BAindex.png)
+(2)当key=item.value，每个key值唯一时，将会直接在1和2之间插入5这个元素。
