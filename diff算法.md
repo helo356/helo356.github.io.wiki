@@ -24,15 +24,16 @@ b.oldEndIdx的值==newStartIdx的值，那么真实dom中的最后一个节点�
 
 B.当四个指针对应的四个值两两都未匹配上，则遍历oldVnode，将newStartIdx对应的值与其一一做比较，如果有相等的值，则将dom中该值移动到最前面，如果没有与newStartIdx对应的值相等的值时，直接将vnode节点插入到dom中相应的oldStartIdx位置。
 举例:
+
 两两不相等：
 ![https://github.com/helo356/helo356.github.io/blob/master/diff1.png](https://github.com/helo356/helo356.github.io/blob/master/diff1.png)
-
-![https://github.com/helo356/helo356.github.io/blob/master/diff2.png](https://github.com/helo356/helo356.github.io/blob/master/diff2.png)
 两两不相等：
-![https://github.com/helo356/helo356.github.io/blob/master/diff3.png](https://github.com/helo356/helo356.github.io/blob/master/diff3.png)
+![https://github.com/helo356/helo356.github.io/blob/master/diff2.png](https://github.com/helo356/helo356.github.io/blob/master/diff2.png)
 newStartIdx==oldEndIdx:
-![https://github.com/helo356/helo356.github.io/blob/master/difff4.png](https://github.com/helo356/helo356.github.io/blob/master/difff4.png)
+![https://github.com/helo356/helo356.github.io/blob/master/diff3.png](https://github.com/helo356/helo356.github.io/blob/master/diff3.png)
 newStartIdx==oldEndIdx==newEndIdx:
-![https://github.com/helo356/helo356.github.io/blob/master/diff5.png](https://github.com/helo356/helo356.github.io/blob/master/diff5.png)
+![https://github.com/helo356/helo356.github.io/blob/master/difff4.png](https://github.com/helo356/helo356.github.io/blob/master/difff4.png)
 newStartIdx>newEndIdx:
+![https://github.com/helo356/helo356.github.io/blob/master/diff5.png](https://github.com/helo356/helo356.github.io/blob/master/diff5.png)
+dom:
 ![https://github.com/helo356/helo356.github.io/blob/master/diff6.png](https://github.com/helo356/helo356.github.io/blob/master/diff6.png)
