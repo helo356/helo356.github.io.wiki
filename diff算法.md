@@ -24,7 +24,7 @@ b.oldEndIdx的值==newStartIdx的值，那么真实dom中的最后一个节点�
 
 B.（**设置key值**）当四个指针对应的四个值两两都未匹配上，则遍历oldVnode，将newStartIdx对应的值与其一一做比较，如果有相等的值，则将dom中该值移动到最前面，如果没有与newStartIdx对应的值相等的值时，直接将vnode节点插入到dom中相应的oldStartIdx位置。
 
-有key值得情况：举例:
+有key值的情况：举例:
 
 两两不相等：
 ![https://github.com/helo356/helo356.github.io/blob/master/diff1.png](https://github.com/helo356/helo356.github.io/blob/master/diff1.png)
