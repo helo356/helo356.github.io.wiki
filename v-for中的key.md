@@ -13,8 +13,6 @@
 (2)当key=item.value，每个key值唯一时，将会直接在1和2之间插入5这个元素。
 
 
-tag:
-
-vue的第一种情况，5、2不会重新create，仅仅是改变text的值，只有3会重新create.
+tag:  vue的第一种情况，5、2不会重新create，仅仅是改变text的值，只有3会重新create.
 
 react的第一种情况，5、2、3均会重新create.
