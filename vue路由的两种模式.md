@@ -23,7 +23,7 @@ window.history.go(1) // 前进一步，-2为后退两步，window.history.length
 </pre>
 url每次改变，都会向后端发送请求，如果不想每次都发送请求，需要后端配合，返回静态页面。  
 3.history和hash对比  
-* pushState()设置新的url可以是和当前url**同源的任意url;hash只可修改#后面的部分，只能设置当前url同文档**的url。
+* pushState()设置新的url可以是和当前url同源的任意url;hash只可修改#后面的部分，只能设置当前url同文档的url。
 * pushState()设置的新url可与当前url一致，这样也会把记录添加到栈中；hash必须设置与当前url不同的url的，才会触发动作将记录添加到栈中。
 * pushState()通过stateObject参数可以添加任意类型的数据到记录中；hash只可添加短字符串。
 * pushState()可额外设置title属性供后续使用。  
