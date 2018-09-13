@@ -1,4 +1,4 @@
-history和Hash模式
+history和Hash模式    
 1.hash模式  
 hash：#(锚点)之后的字符,修改hash会触发hashChange事件，且不会向后端发送ajax请求。  
 2.history模式  
