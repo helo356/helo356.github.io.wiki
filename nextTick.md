@@ -20,10 +20,10 @@
 函数执行步骤：  
 　事件循环1:  
 　　step1: this.composeList12() -> update list1, update list2 -> 绑定tick’1&2’  
-　　step2: this.composeList34() -> update list3 -> 绑定tick’3’ -> 设置异步1setTimeout1 -> 设置异步 macroCallback -> promise的同步任务 -> promise.then -> console.log(1)  
+　　step2: this.composeList34() -> update list3 -> 绑定tick’3’ -> 设置异步1setTimeout1 -> 设置异步macroCallback -> promise -> console.log(1)  
 　　step3: this.composeList5() -> 绑定tick’5-1’ -> 设置异步2setTimeout2   
 　　step4: 绑定tick’test’  
 　事件循环2:  
-　　将setTimeout1的callback推入执行栈 -> update list4 -> 绑定tick’4’  
+　　promise.then-> 将setTimeout1的callback推入执行栈 -> update list4 -> 绑定tick’4’  
 　事件循环3:  
 　　将setTimeout2的callback推入执行栈 -> update list5 -> 绑定tick’5’  
