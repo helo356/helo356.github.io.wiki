@@ -16,7 +16,7 @@
 (6)重复(4)(5)。 
     
  
-(1)->(4)->(5)>(4)(5)的循环。  
+(1)->(4)->(5)->(4)(5)的循环。  
 异步：  
 >(1）onclick、setTimeout的cb进入macrotask   
 (2) promise的then进入microtask   
