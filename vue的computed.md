@@ -35,7 +35,7 @@ get过程：
   } else {
       debugger
       //在实例化watcher时会执行get方法
-      this.value = this.get()//获取this.msg时
+      this.value = this.get()
   }
 </pre>  
 3.当template中有计算属性如{{this.msg}},则会去执行createComputedGetter中的getter,进而执行watcher.depend()，此时的Dep.target是渲染watcher，相当于渲染watcher订阅了computed watcher。  
