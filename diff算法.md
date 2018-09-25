@@ -1,6 +1,6 @@
 当重新修改标签内的值，会在vnode中对两次修改前后的节点进行对比。
 
-1）如果修改前后两个节点所对应的vnode不同（key、tag、input的type类型、comment、data都相同），则直接创建新的vnode，并将其插入到oldVnode的兄弟节点，再通过父节点将oldVnode删除。（在渲染{{message}}时，在oldVnode销毁之前打断点会出现message和hello同时出现在页面的情况。）
+1）如果修改前后两个节点所对应的vnode不同（key、tag相同），则直接创建新的vnode，并将其插入到oldVnode的兄弟节点，再通过父节点将oldVnode删除。（在渲染{{message}}时，在oldVnode销毁之前打断点会出现message和hello同时出现在页面的情况。）
 
 2）如果修改前后的两个节点所对应的vnode相同，则进行patchVnode，其使用了diff算法。
 
