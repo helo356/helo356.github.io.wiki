@@ -59,7 +59,7 @@ evaluate () {
 6.返回value.  
 
 set过程：  
->1.this.dep的update,此时的this.dep是computed watcher,如果当前有订阅computed watcher的话，执行this.dep.notify(),针对本分析过程，由于有渲染watcher订阅了computed watcher，所以执行。如果computed watcher没有订阅者，则直接将this.dirty=true。 
+1.this.dep的update,此时的this.dep是computed watcher,如果当前有订阅computed watcher的话，执行this.dep.notify(),针对本分析过程，由于有渲染watcher订阅了computed watcher，所以执行。如果computed watcher没有订阅者，则直接将this.dirty=true。 
 <pre>
   if (this.computed) {
       if (this.dep.subs.length === 0) {
