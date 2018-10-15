@@ -1,7 +1,7 @@
 分析:
-<pre> 
+```javascript
 {{this.msg}}
-</pre>
+```
 <pre> 
 msg(){
    return this.firstMsg+this.secondMsg;
