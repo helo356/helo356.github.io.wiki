@@ -10,7 +10,7 @@
 
 举例：
 
-<pre>
+```javascript
 addDep (dep: Dep) {
     const id = dep.id
     if (!this.newDepIds.has(id)) {
@@ -21,26 +21,26 @@ addDep (dep: Dep) {
       }
     }
   }
-</pre>
+```
 
 当执行addDep时，会把dep存起来，这里初始化两个数组的原因就是去重。
 
 第一种情况：
 
-<pre>
+```javascript
 upMsg(){
   return this.msg+this.msg;
 }
-</pre>
+```
 
 取this.msg时会触发两次getter函数，dep.depend()没有任何判断重复条件，第一次取this.msg时，newDepIds和depIds都会更新，第二次取this.msg时，由于newDepIds中已经存在改实例的id,将会直接忽略。
 
 第二种情况：
 
-<pre>
+```javascript
 mounted(){
   this.msg="xxx"
 }
-</pre>
+```
 
 在msg取完值后会执行cleanupDeps，该函数会将newDepIds清空。当再次执行this.msg时，虽然newDepIds已经清空，但是depIds中仍然有该实例的id，因此不会对msg重复依赖。
