@@ -1,4 +1,4 @@
-入口文件： core/instance/state.js 流程：
+`入口文件`： core/instance/state.js 流程：
 
 1.通过 this.msg = xxx 来修改 msg 的值，他被 observer 监听，因此 observer 可以知道这个更新的发生
 
