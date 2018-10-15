@@ -10,9 +10,9 @@ diff算法：
 
 1）定义了四个指针:
 
-<pre>
+```javascript
  oldStartIdx、oldEndIdx、newStartIdx、newEndIdx
-</pre>
+```
 
 2）dom中的vnode替换原则包括：
 
