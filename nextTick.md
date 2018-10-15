@@ -44,7 +44,7 @@ c、在同一事件循环中，如果存在多个nextTick，将会按最初的�
 d、从同步执行环境中的四个tick对应的‘li’数量均为30000可看出，同一事件循环中，nextTick所在的视图是相同的；  
 e、只有同步环境执行完毕，DOM渲染完毕之后，才会处理异步callback  
 f、每个异步callback最后都会处在一个独立的事件循环中，对应自己独立的nextTick;  
-<pre>
+```javascript
        var vm = new Vue({
             el: '#main',
             data() {
@@ -165,6 +165,6 @@ f、每个异步callback最后都会处在一个独立的事件循环中，对�
                 }
             }
         });
-</pre>  
+``` 
 运行结果：  
 ![https://github.com/helo356/helo356.github.io/blob/master/nextTick%E8%BF%90%E8%A1%8C%E7%BB%93%E6%9E%9C.png](https://github.com/helo356/helo356.github.io/blob/master/nextTick%E8%BF%90%E8%A1%8C%E7%BB%93%E6%9E%9C.png)
