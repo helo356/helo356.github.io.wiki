@@ -2,7 +2,7 @@ history和Hash模式
 1.hash模式  
 hash：#(锚点)之后的字符,修改hash会触发hashChange事件，且不会向后端发送ajax请求。  
 2.history模式  
-<pre>
+```javascript
 window.history.pushState(state, title, url) 
 // state：需要保存的数据，这个数据在触发popstate事件时，可以在event.state里获取
 // title：标题，基本没用，一般传 null
@@ -20,7 +20,7 @@ window.addEventListener("popstate", function() {
 window.history.back() // 后退
 window.history.forward() // 前进
 window.history.go(1) // 前进一步，-2为后退两步，window.history.lengthk可以查看当前历史堆栈中页面的数量
-</pre>
+```
 url每次改变，都会向后端发送请求，如果不想每次都发送请求，需要后端配合，返回静态页面。  
 3.history和hash对比  
 * pushState()设置新的url可以是和当前url同源的任意url;hash只可修改#后面的部分，只能设置当前url同文档的url。
